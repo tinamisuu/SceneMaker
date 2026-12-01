@@ -25,3 +25,7 @@ Use $skill-installer to install https://github.com/tinamisuu/SceneMaker/tree/mai
 ```
 
 After installation, invoke the workflow with `$scenemaker`.
+
+## License
+
+The SceneMaker skill and README text are licensed under the [MIT License](LICENSE). The studio comparison image in `examples/` is excluded from this grant.
